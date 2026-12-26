@@ -1,4 +1,4 @@
-# Dados do Ementário: TST
+# Dados do Ementário: TJSC desde outubro de 2025 e TJDFT de 2022 e 2023
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).
